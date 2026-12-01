@@ -376,17 +376,70 @@ HERO
 ==================================================*/
 .work-link {
     margin: 80px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.demo-lead {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 16px;
+    letter-spacing: 0.08em;
+    animation: floatLead 2.4s ease-in-out infinite;
 }
 
 .work-link .btn-box {
+    position: relative;
     color: var(--dark);
     background: rgba(255, 156, 199, .7);
     gap: 20px;
+    overflow: visible;
 }
 
 .work-link .btn-box span {
     font-size: 40px;
+    display: inline-block;
+    transition: transform 0.3s ease;
 }
+
+.work-link .btn-box::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 40px;
+    border: 2px solid rgba(255, 156, 199, 0.9);
+    animation: pinkPulse 2.4s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    pointer-events: none;
+}
+
+.work-link .btn-box:hover {
+    background: rgba(255, 156, 199, 0.95);
+    opacity: 1;
+}
+
+.work-link .btn-box:hover span {
+    transform: translateX(10px);
+}
+
+/* アニメーション定義 */
+@keyframes pinkPulse {
+    0% {
+        transform: scale(1);
+        opacity: 0.85;
+    }
+    100% {
+        transform: scale(1.06, 1.25);
+        opacity: 0;
+    }
+}
+
+@keyframes floatLead {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+}
+
 
 /*
 デザイン画像
@@ -506,3 +559,4 @@ FOOTER
     gap: 10px;              
     font-size: 24px;
 }
+
