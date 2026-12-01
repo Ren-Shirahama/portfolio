@@ -500,7 +500,7 @@ SKILLS
 ABOUT
 ==================================================*/
 .about {
-    padding: 0px 150px;
+    padding: 0px 100px;
 }
 
 /*蓮の画像*/
@@ -514,8 +514,8 @@ ABOUT
 
 /*Aboutボックス*/
 .about-content {
-    width: 955px;
-    padding: 40px 60px;
+    width: 1100px;
+    padding: 40px 30px;
     margin: 30px auto;
     text-align: center;
     border-radius: 70px;
