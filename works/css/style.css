@@ -417,6 +417,15 @@ HERO
     background-color: white;
 }
 
+.moc-img {
+    display: flex;
+    flex-direction: column;
+    align-items: center;}
+
+.moc-img img {
+    width: auto;
+    height: 500px;
+}
 /*
 ページボタン
 ==================================================*/
